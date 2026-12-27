@@ -3,15 +3,5 @@
   "showHolidays": true,
   "del": [],
   "edit": {},
-  "add": [
-    {
-      "t": "test",
-      "d": "test",
-      "w": "test",
-      "c": "기타",
-      "k": "2026-12-29",
-      "hide": false,
-      "id": "amy6533j8526"
-    }
-  ]
+  "add": []
 }
